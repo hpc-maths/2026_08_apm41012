@@ -163,6 +163,14 @@ project:
           title: PC 4
         - file: contents/pc/pc05.ipynb
           title: PC 5
+        - file: contents/pc/pc06.ipynb
+          title: PC 6
+        - file: contents/pc/pc07.ipynb
+          title: PC 7
+        - file: contents/pc/pc08.ipynb
+          title: PC 8
+        - file: contents/pc/pc09.ipynb
+          title: PC 9
     - title: Tutorial
       children:
         - file: contents/tutorial/tuto_01.ipynb
